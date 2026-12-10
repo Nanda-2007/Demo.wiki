@@ -1,2 +1,2 @@
 Welcome to the Demo wiki! 
-Im in The Examoination Hall
+Im in The Examination Hall
